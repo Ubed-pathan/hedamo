@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Hedamo Organic Honey",
+  "image": "/honey.jpg",
+    "category": "Food",
+    "short": "Pure wild honey from organic farms.",
+    "description": "Pure, unprocessed wild honey harvested responsibly from organic farms. Rich in antioxidants and enzymes.",
+    "features": ["Unprocessed", "Nutrient-rich", "Eco-friendly"],
+    "nutrition": {"calories": 70, "sugar": "15g", "carbs": "17g", "fat": "0g"},
+    "traceability": {
+      "origin": "Himalayan Foothills",
+      "harvestDate": "2025-06-05",
+      "batch": "HOH-0625-014"
+    },
+    "pricing": {"mrp": 12.99, "sale": 10.49, "currency": "USD"},
+    "specs": {"weight": "500g", "packaging": "Glass Jar", "purity": "100%"},
+    "reviews": [
+      {"user": "Aisha", "rating": 5, "comment": "Best honey I've tasted."},
+      {"user": "Mark", "rating": 4, "comment": "Great flavor, lovely packaging."}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Hedamo Herbal Tea Mix",
+  "image": "/tea.jpg",
+    "category": "Beverage",
+    "short": "Soothing blend of organic herbs.",
+    "description": "A calming blend of chamomile, lemongrass, and mint to unwind naturally.",
+    "features": ["Caffeine-free", "Handpicked", "Aromatic"],
+    "nutrition": {"calories": 0, "sugar": "0g", "carbs": "0g", "fat": "0g"},
+    "traceability": {
+      "origin": "Nilgiri Hills",
+      "harvestDate": "2025-05-22",
+      "batch": "HTM-0525-008"
+    },
+    "pricing": {"mrp": 8.5, "sale": 7.0, "currency": "USD"},
+    "specs": {"weight": "200g", "packaging": "Resealable Pouch", "blend": "Chamomile, Lemongrass, Mint"},
+    "reviews": [
+      {"user": "Priya", "rating": 5, "comment": "Very relaxing!"},
+      {"user": "Ivan", "rating": 4, "comment": "Lovely aroma."}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Hedamo Cold-Pressed Olive Oil",
+  "image": "/oil.jpg",
+    "category": "Grocery",
+    "short": "Extra virgin, cold-pressed olive oil.",
+    "description": "Extra virgin olive oil from first cold press, ideal for salads and light sautéing.",
+    "features": ["Cold-pressed", "Extra virgin", "Rich flavor"],
+    "nutrition": {"calories": 119, "fat": "14g", "saturatedFat": "2g"},
+    "traceability": {"origin": "Crete, Greece", "harvestDate": "2025-03-10", "batch": "EVOO-0325-003"},
+    "pricing": {"mrp": 18.99, "sale": 16.49, "currency": "USD"},
+    "specs": {"volume": "500ml", "packaging": "Dark Glass Bottle", "acidity": "<0.8%"},
+    "reviews": [
+      {"user": "Lena", "rating": 5, "comment": "Fresh and smooth."},
+      {"user": "Ken", "rating": 4, "comment": "Great for dressings."}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Hedamo Dark Chocolate (70%)",
+  "image": "/chocolate.jpg",
+    "category": "Confectionery",
+    "short": "Rich 70% cacao premium dark chocolate.",
+    "description": "Smooth, rich dark chocolate with 70% cacao, crafted in small batches.",
+    "features": ["Small-batch", "Ethically sourced", "Vegan"],
+    "nutrition": {"calories": 170, "sugar": "8g", "fat": "12g"},
+    "traceability": {"origin": "Ecuador", "harvestDate": "2025-02-12", "batch": "DCH-0225-011"},
+    "pricing": {"mrp": 4.99, "sale": 3.99, "currency": "USD"},
+    "specs": {"weight": "100g", "packaging": "Paper Wrap", "cacao": "70%"},
+    "reviews": [
+      {"user": "Nora", "rating": 5, "comment": "Perfect bitterness."},
+      {"user": "Tom", "rating": 4, "comment": "Great value."}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Hedamo Almond Butter",
+  "image": "/butter.jpg",
+    "category": "Spread",
+    "short": "Creamy roasted almond butter.",
+    "description": "Stone-ground almond butter made from 100% roasted almonds, no added sugar.",
+    "features": ["No added sugar", "Protein-rich", "Stone-ground"],
+    "nutrition": {"calories": 190, "protein": "7g", "fat": "16g"},
+    "traceability": {"origin": "California, USA", "harvestDate": "2025-04-18", "batch": "AB-0425-009"},
+    "pricing": {"mrp": 9.99, "sale": 8.49, "currency": "USD"},
+    "specs": {"weight": "340g", "packaging": "Glass Jar", "texture": "Creamy"},
+    "reviews": [
+      {"user": "Mia", "rating": 5, "comment": "So smooth!"},
+      {"user": "Arun", "rating": 4, "comment": "Great on toast."}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Hedamo Organic Oats",
+  "image": "/oats.jpg",
+    "category": "Cereal",
+    "short": "Whole rolled organic oats.",
+    "description": "Hearty whole rolled oats perfect for breakfast bowls and baking.",
+    "features": ["High fiber", "Whole grain", "Organic"],
+    "nutrition": {"calories": 150, "fiber": "4g", "protein": "5g"},
+    "traceability": {"origin": "Saskatchewan, Canada", "harvestDate": "2025-07-01", "batch": "OATS-0725-004"},
+    "pricing": {"mrp": 5.99, "sale": 4.99, "currency": "USD"},
+    "specs": {"weight": "1kg", "packaging": "Resealable Pouch", "cut": "Rolled"},
+    "reviews": [
+      {"user": "Sara", "rating": 5, "comment": "Great texture."},
+      {"user": "Leo", "rating": 4, "comment": "Cooks evenly."}
+    ]
+  }
+]
