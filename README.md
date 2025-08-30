@@ -2,12 +2,14 @@
 
 Card-based product details with Next.js 14 + Tailwind CSS v3.
 
+## Live Demo
+
+https://hedamo-zeta.vercel.app/
+
 ![Homepage](./public/homepage.png)
 ![Product Page](./public/productpage.png)
 
-## Live Demo
 
-https://your-vercel-live-url.example (replace with your deployed link)
 
 ## About
 
